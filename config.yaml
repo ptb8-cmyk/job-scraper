@@ -1,0 +1,107 @@
+# Entry-level full-time analyst job tracker settings (data / business analyst, US or remote).
+# Edit this file on GitHub to change what gets matched; the next run picks it up.
+# Patterns are case-insensitive regular expressions.
+
+# ---------------------------------------------------------------- what counts as a match
+
+# Only postings from the last this-many days are tracked (older ones are usually filled).
+max_age_days: 30
+
+# Pay: dropped if the posting (or the source list) shows pay below this, per hour.
+# Yearly pay is turned into hourly by dividing by 2,080 hours ($30/hr = $62,400/yr).
+min_hourly: 30
+# With a range like "$25-$35/hr": "top" keeps it (it can reach $30), "bottom" drops it
+# (it might start below $30).
+judge_pay_by: top
+# true = also drop postings that don't list pay at all (many don't).
+require_pay: false
+
+# Experience: dropped if the posting requires more than this many years
+# (0 = no experience; "0-2 years" is fine, "1+ years" is not).
+# Sentences that only say "preferred" / "a plus" / "nice to have" don't count.
+max_years_required: 0
+
+# Graduation date (year-month). Postings that only take other graduating classes
+# ("Class of 2027", "graduating between Dec 2026 and Aug 2027", "graduated in the last 6
+# months") are dropped. Leave empty to switch this off.
+graduated: 2026-06
+
+# Location: US only, remote included. A posting is kept if one of its locations (split on
+# ";") matches location_patterns and not location_exclude_patterns. A blank location is kept.
+# To allow anywhere, make location_patterns an empty list: []
+location_patterns:
+  - 'united states|\bu\.?s\.?a?\b|remote|anywhere|nationwide'
+  - '(,|^)\s*(AL|AK|AZ|AR|CA|CO|CT|DE|DC|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY)\b'
+  - '\b(alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming)\b'
+  - '\b(nyc|sf|san francisco|bay area|silicon valley|seattle|chicago|boston|atlanta|austin|los angeles|dallas|houston|denver)\b'
+location_exclude_patterns:
+  - 'canada|\b(ON|QC|BC|AB|MB|NS|NB|NL|PE|SK)\b,|toronto|montreal|vancouver|waterloo|calgary|ottawa'
+  - '\b(uk|united kingdom|england|london|ireland|india|china|germany|france|spain|italy|netherlands|singapore|japan|australia|mexico|brazil|israel|poland|switzerland|hong kong|taiwan|korea|philippines|emea|apac|latam|europe)\b'
+
+# The title must match one of these: analyst-type roles.
+role_patterns:
+  - '\banaly(st|tics)\b'
+  - 'business intelligence|\bbi\b|insights?\b|reporting'
+
+# Analyst roles that usually need a different background: dropped.
+role_exclude_patterns:
+  - 'security|cyber|\bsoc\b|threat|penetration|malware|forensic|(?<!business )intelligence analyst|clinical|lab\b|laboratory|chemist|behavior analyst|\baba\b|rbt\b|legal|paralegal|claims'
+  - 'scientist|technician|asbestos|\bcell\b|bio|chemical|environmental testing|geophysic|programmer'
+  # engineering jobs (the career change is away from these), unless the title is an analyst role
+  - '\bengineer\b(?!.*\banalyst\b)'
+
+
+# Dropped if the title matches any of these (not entry level, or not full time).
+exclude_patterns:
+  - '\b(senior|sr\.?|staff|principal|lead|director|head of|vp|vice president|chief|architect|distinguished)\b'
+  - '\b(ii|iii|iv|v)\b|\b(level|lvl|l)\s*[2-9]\b|\s[2-5]$|\b(mid|experienced)\b'
+  - '\b(intern|internship|co[\s-]?op|part[\s-]?time|contractor|temporary|temp|seasonal|freelance|per diem)\b|\(contract\)|[-–,]\s*contract\b|contract[\s-]to[\s-]hire'
+  - '\b(phd|ph\.d|postdoc|post[\s-]?doctoral)\b'
+  - '\b(student|students|graduate assistant|teaching assistant|research assistant|summer|apprentice|apprenticeship|fellow|fellowship|working student|werkstudent|stagiaire|praktikum)\b'
+
+# "Manager" titles are dropped unless they look like an entry-level role.
+manager_ok: '\b(associate|assistant|junior|jr|entry|new grad|graduate|trainee|in[\s-]training|apm|rotational)\b'
+
+# Groups on the board, checked in order on the title; the first match names the group.
+# "Engineering & ops analyst" roles are where a mechanical engineering degree helps most.
+# To only keep some groups, list them under only_categories (e.g. [Data analyst]).
+categories:
+  Engineering & ops analyst: 'operations|supply chain|logistics|manufactur|quality|engineering|cost|pricing|planning|process|procurement|inventory|production|reliability|industrial|energy|technical|systems?\b'
+  Data analyst: 'data|analytics|business intelligence|\bbi\b|insights?|reporting|\bsql\b'
+  Business analyst: 'business|strategy|product|marketing|sales|revenue|growth|customer|consult'
+  Finance analyst: 'financ|fp&a|investment|credit|risk|treasury|valuation|banking|equity|accounting'
+  Other analyst: '.'
+only_categories: []
+
+# Dropped if the posting itself says it is part-time, a contract or temporary.
+not_full_time_pattern: '(employment|job|position|work|contract) type\s*:?\s*(part[\s-]?time|contract|temporary|seasonal|fixed[\s-]?term)|this (is an?|position is an?|role is an?) (part[\s-]?time|temporary|contract|seasonal|fixed[\s-]?term)'
+
+# Open each posting to read its pay, experience and job type. Results are cached for
+# recheck_days. A run reads at most max_reads postings (Workday sites: max_workday_reads,
+# since Workday blocks fast readers); the rest wait for the next run.
+verify:
+  enabled: true
+  recheck_days: 7
+  max_reads: 800
+  max_workday_reads: 40
+
+# ---------------------------------------------------------------- where postings come from
+sources:
+  simplify:          # SimplifyJobs new-grad list
+    enabled: true
+    urls:
+      - https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json
+  speedyapply:       # SpeedyApply US new-grad lists (they have a salary column)
+    enabled: true
+    urls:
+      - https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/NEW_GRAD_USA.md
+      - https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md
+  # Jobright new-grad lists. Their links go to jobright.ai, which this tracker doesn't read,
+  # so pay and experience can't be checked for postings found only there (marked "?").
+  jobright:
+    enabled: true
+    urls:
+      - https://raw.githubusercontent.com/jobright-ai/2026-Data-Analysis-New-Grad/master/README.md
+      - https://raw.githubusercontent.com/jobright-ai/2026-Business-Analyst-New-Grad/master/README.md
+      - https://raw.githubusercontent.com/jobright-ai/2026-Consultant-New-Grad/master/README.md
+      - https://raw.githubusercontent.com/jobright-ai/2026-Engineering-New-Grad/master/README.md   # operations / manufacturing analysts
