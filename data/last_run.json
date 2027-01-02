@@ -1,19 +1,201 @@
 {
- "last_run": "2027-01-02 09:43 UTC",
+ "last_run": "2027-01-02 19:46 UTC",
  "rows": [
   {
-   "id": "ffc6579b",
+   "id": "5187c5dc",
    "first_seen": "2027-01-02",
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
+   "category": "Other analyst",
+   "company": "Vishay Intertechnology, Inc.",
+   "title": "QC Failure Analyst",
+   "location": "Niagara Falls, NY, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6ac6bbc8372c01f6cd73ed50?utm_campaign=Engineering%20and%20Development&utm_source=1103"
+  },
+  {
+   "id": "d0ee5daa",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-02",
+   "category": "Engineering & ops analyst",
+   "company": "Procter & Gamble",
+   "title": "International Transportation Operations - Lane Analyst",
+   "location": "Cincinnati, OH, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6aff426e1c42ea8f6b9fed8b?utm_campaign=Engineering%20and%20Development&utm_source=1103"
+  },
+  {
+   "id": "fbcda534",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-02",
+   "category": "Other analyst",
+   "company": "McKinsey & Company",
+   "title": "Knowledge Analyst - Automotive",
+   "location": "Boston, MA, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6b1c229d959ce4f699bf9eac?utm_campaign=Data%20Analysis&utm_source=1103"
+  },
+  {
+   "id": "652e9cbd",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-02",
    "category": "Data analyst",
-   "company": "Meridian Review Group",
-   "title": "Data Analyst",
+   "company": "Lockton",
+   "title": "Pharmacy Data Analyst",
+   "location": "Minneapolis, MN, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6ab63398d85922de20ce46dc?utm_campaign=Data%20Analysis&utm_source=1103"
+  },
+  {
+   "id": "92e4ef03",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-02",
+   "category": "Business analyst",
+   "company": "ISO New England Inc.",
+   "title": "Business Analyst",
+   "location": "Holyoke, MA, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6b1c0a4fca2a1f46a5942d79?utm_campaign=Business%20Analyst&utm_source=1103"
+  },
+  {
+   "id": "15c8cc50",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-02",
+   "category": "Other analyst",
+   "company": "Honeywell Aerospace",
+   "title": "Honeywell Aerospace Early Career \u2013 IT Analyst",
    "location": "United States",
    "pay": "?",
    "experience": "?",
    "note": "Jobright link: open it to check pay and experience",
    "sources": "Jobright",
-   "url": "https://jobright.ai/jobs/info/6b3814a14d43cd23618d2a48?utm_campaign=Data%20Analysis&utm_source=1103"
+   "url": "https://jobright.ai/jobs/info/6a973383246d697dcee03eb8?utm_campaign=Engineering%20and%20Development&utm_source=1103"
+  },
+  {
+   "id": "9c1b4752",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-02",
+   "category": "Engineering & ops analyst",
+   "company": "HII",
+   "title": "ENGINEER PLANNING ANALYST 1",
+   "location": "Newport News, VA, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6b38bad3d5e448a481ebd103?utm_campaign=Engineering%20and%20Development&utm_source=1103"
+  },
+  {
+   "id": "344bedf3",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-02",
+   "category": "Other analyst",
+   "company": "Gradian Thermal Solutions",
+   "title": "Associate NPI Analyst (51855)",
+   "location": "Dayton, MN, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6b1c451dca2a1f46a5944007?utm_campaign=Engineering%20and%20Development&utm_source=1103"
+  },
+  {
+   "id": "4caeabaf",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-02",
+   "category": "Engineering & ops analyst",
+   "company": "Goldman Sachs",
+   "title": "2027 / Americas / New York City Area / Engineering / New Analyst",
+   "location": "New York, NY, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6b39167458d1f68124158700?utm_campaign=Engineering%20and%20Development&utm_source=1103"
+  },
+  {
+   "id": "58c952eb",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-02",
+   "category": "Other analyst",
+   "company": "Further",
+   "title": "Graduate Program: Entry Level Analyst 2027",
+   "location": "Cleveland, OH, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6b007e07d1fe3bc162e3c20d?utm_campaign=Business%20Analyst&utm_source=1103"
+  },
+  {
+   "id": "d4057d31",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-02",
+   "category": "Other analyst",
+   "company": "EY",
+   "title": "SDC Camunda Workflow Automation Engineer---Analyst---Raleigh, NC or Dallas, TX",
+   "location": "Raleigh, NC, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6af7dcf9d0eefb7d11b8fa3c?utm_campaign=Engineering%20and%20Development&utm_source=1103"
+  },
+  {
+   "id": "162b6283",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-02",
+   "category": "Data analyst",
+   "company": "Coalition for Responsible Community Development",
+   "title": "Data and Reporting Analyst",
+   "location": "Los Angeles, CA, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6b1c709475a7562d0085cf00?utm_campaign=Data%20Analysis&utm_source=1103"
+  },
+  {
+   "id": "47da22dc",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-02",
+   "category": "Other analyst",
+   "company": "Addepar",
+   "title": "AddeGrad Program (2027) - Client Solutions Analyst",
+   "location": "Salt Lake City, UT, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6aaaf9f9c85610f4a4842c61?utm_campaign=Engineering%20and%20Development&utm_source=1103"
+  },
+  {
+   "id": "0655b32d",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-02",
+   "category": "Data analyst",
+   "company": "AAR",
+   "title": "Data Entry Analyst",
+   "location": "Rockford, IL, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6adbc58f389e06bb41ad3b9c?utm_campaign=Engineering%20and%20Development&utm_source=1103"
   },
   {
    "id": "2ded2892",
@@ -30,18 +212,46 @@
    "url": "https://jobright.ai/jobs/info/6b3898362b2a00ec06fd1d06?utm_campaign=Engineering%20and%20Development&utm_source=1103"
   },
   {
-   "id": "a726704e",
-   "first_seen": "2027-01-01",
-   "posted": "2027-01-02",
+   "id": "c52bd637",
+   "first_seen": "2027-01-02",
+   "posted": "2027-01-01",
+   "category": "Engineering & ops analyst",
+   "company": "Family Dollar",
+   "title": "Systems Analyst-Merchandising",
+   "location": "Chesapeake, VA, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6ae8fcfefb2cd420ace6b0af?utm_campaign=Engineering%20and%20Development&utm_source=1103"
+  },
+  {
+   "id": "844a117f",
+   "first_seen": "2027-01-02",
+   "posted": "2026-12-16",
    "category": "Data analyst",
-   "company": "TowneBank",
-   "title": "Business Data Analyst",
-   "location": "Norfolk, VA",
-   "pay": "Not listed",
-   "experience": "None stated",
-   "note": "",
-   "sources": "Jobright, SpeedyApply",
-   "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=e8bbca61-16ac-44fd-80cf-c8b39c72efcf"
+   "company": "Endeavor Health",
+   "title": "Data Analytics Analyst I",
+   "location": "USA",
+   "pay": "?",
+   "experience": "?",
+   "note": "Couldn't read posting (HTTP 429)",
+   "sources": "SpeedyApply",
+   "url": "https://nshs.wd1.myworkdayjobs.com/en-US/ns-eeh/job/SRO-Corporate-Center-Warrenville-4201-Winfield-Road/Data-Analytics-Analyst-I_R51326"
+  },
+  {
+   "id": "388187da",
+   "first_seen": "2027-01-02",
+   "posted": "2026-12-11",
+   "category": "Finance analyst",
+   "company": "Guggenheim Securities",
+   "title": "Equity Research Analyst -Software",
+   "location": "New York City, NY",
+   "pay": "?",
+   "experience": "?",
+   "note": "Couldn't read posting (HTTP 429)",
+   "sources": "SpeedyApply",
+   "url": "https://guggenheim.wd1.myworkdayjobs.com/en-US/guggenheim_careers/job/New-York-City-NY--US/Equity-Research-Analyst--Software_15012"
   },
   {
    "id": "9c5448a9",
@@ -84,6 +294,20 @@
    "note": "Jobright link: open it to check pay and experience",
    "sources": "Jobright",
    "url": "https://jobright.ai/jobs/info/6afe1fc20324c008a17e47ac?utm_campaign=Data%20Analysis&utm_source=1103"
+  },
+  {
+   "id": "a726704e",
+   "first_seen": "2027-01-01",
+   "posted": "2027-01-01",
+   "category": "Data analyst",
+   "company": "TowneBank",
+   "title": "Business Data Analyst",
+   "location": "Norfolk, VA",
+   "pay": "Not listed",
+   "experience": "None stated",
+   "note": "",
+   "sources": "Jobright, SpeedyApply",
+   "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=e8bbca61-16ac-44fd-80cf-c8b39c72efcf"
   },
   {
    "id": "b1d25ad8",
@@ -242,7 +466,7 @@
   {
    "id": "500406de",
    "first_seen": "2027-01-01",
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "category": "Data analyst",
    "company": "Network Health",
    "title": "Epic BI Developer",
@@ -252,20 +476,6 @@
    "note": "",
    "sources": "SpeedyApply",
    "url": "https://recruiting.ultipro.com/net1004/JobBoard/4854471e-f2ab-4bed-a3cd-3f7a1072bfef/OpportunityDetail?opportunityId=b418e90a-7226-45c7-ba5d-1aea2314d9f1"
-  },
-  {
-   "id": "7a8c6756",
-   "first_seen": "2026-12-31",
-   "posted": "2027-01-01",
-   "category": "Engineering & ops analyst",
-   "company": "Copia Power",
-   "title": "Analyst - AI & Systems",
-   "location": "Dana Point, CA +4",
-   "pay": "Not listed",
-   "experience": "None stated",
-   "note": "",
-   "sources": "SpeedyApply",
-   "url": "https://job-boards.greenhouse.io/copiapower/jobs/4572837009"
   },
   {
    "id": "0e2cd482",
@@ -310,34 +520,6 @@
    "url": "https://jobright.ai/jobs/info/6afcca01e8a9612f4e0db926?utm_campaign=Data%20Analysis&utm_source=1103"
   },
   {
-   "id": "f83abf8a",
-   "first_seen": "2026-12-31",
-   "posted": "2026-12-31",
-   "category": "Data analyst",
-   "company": "Home Depot",
-   "title": "IDM Data Analyst",
-   "location": "Atlanta, GA",
-   "pay": "?",
-   "experience": "?",
-   "note": "Couldn't read posting (HTTP 429)",
-   "sources": "SpeedyApply",
-   "url": "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/IDM-Data-Analyst_Req201933"
-  },
-  {
-   "id": "097fc291",
-   "first_seen": "2026-12-31",
-   "posted": "2026-12-31",
-   "category": "Other analyst",
-   "company": "HealthPartners",
-   "title": "Application Analyst and Developer - Epic Radiant",
-   "location": "Bloomington, MN",
-   "pay": "?",
-   "experience": "?",
-   "note": "Couldn't read posting",
-   "sources": "SpeedyApply",
-   "url": "https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4003/job/126285"
-  },
-  {
    "id": "1be95c17",
    "first_seen": "2026-12-31",
    "posted": "2026-12-31",
@@ -366,18 +548,18 @@
    "url": "https://jobright.ai/jobs/info/6b0fdd9d6aaa284d4e1fddb3?utm_campaign=Business%20Analyst&utm_source=1103"
   },
   {
-   "id": "163ee1c4",
+   "id": "7a8c6756",
    "first_seen": "2026-12-31",
    "posted": "2026-12-31",
-   "category": "Data analyst",
-   "company": "Datavail",
-   "title": "Power BI Developer",
-   "location": "Remote - Concord, NC",
-   "pay": "?",
-   "experience": "?",
-   "note": "Couldn't read posting",
+   "category": "Engineering & ops analyst",
+   "company": "Copia Power",
+   "title": "Analyst - AI & Systems",
+   "location": "Dana Point, CA +4",
+   "pay": "Not listed",
+   "experience": "None stated",
+   "note": "",
    "sources": "SpeedyApply",
-   "url": "https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/2059"
+   "url": "https://job-boards.greenhouse.io/copiapower/jobs/4572837009"
   },
   {
    "id": "16367195",
@@ -391,7 +573,7 @@
    "experience": "?",
    "note": "Jobright link: open it to check pay and experience",
    "sources": "Jobright",
-   "url": "https://jobright.ai/jobs/info/6afd2fdff1e9f80d47c3371f?utm_campaign=Data%20Analysis&utm_source=1103"
+   "url": "https://jobright.ai/jobs/info/6afd0a98d96a0d1196c7266e?utm_campaign=Data%20Analysis&utm_source=1103"
   },
   {
    "id": "17a876ab",
@@ -492,6 +674,34 @@
    "url": "https://careers.mitre.org/us/en/job/R117763"
   },
   {
+   "id": "f83abf8a",
+   "first_seen": "2026-12-31",
+   "posted": "2026-12-30",
+   "category": "Data analyst",
+   "company": "Home Depot",
+   "title": "IDM Data Analyst",
+   "location": "Atlanta, GA",
+   "pay": "?",
+   "experience": "?",
+   "note": "Couldn't read posting (HTTP 429)",
+   "sources": "SpeedyApply",
+   "url": "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/IDM-Data-Analyst_Req201933"
+  },
+  {
+   "id": "097fc291",
+   "first_seen": "2026-12-31",
+   "posted": "2026-12-30",
+   "category": "Other analyst",
+   "company": "HealthPartners",
+   "title": "Application Analyst and Developer - Epic Radiant",
+   "location": "Bloomington, MN",
+   "pay": "?",
+   "experience": "?",
+   "note": "Couldn't read posting",
+   "sources": "SpeedyApply",
+   "url": "https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4003/job/126285"
+  },
+  {
    "id": "690d7b75",
    "first_seen": "2026-12-31",
    "posted": "2026-12-30",
@@ -506,18 +716,18 @@
    "url": "https://jobright.ai/jobs/info/6b35c49fdc2f7ffbf87d6a9b?utm_campaign=Data%20Analysis&utm_source=1103"
   },
   {
-   "id": "f07ed424",
+   "id": "163ee1c4",
    "first_seen": "2026-12-31",
-   "posted": "2026-12-19",
+   "posted": "2026-12-30",
    "category": "Data analyst",
-   "company": "University of South Florida",
-   "title": "Statistical Data Analyst",
-   "location": "Tampa, FL",
+   "company": "Datavail",
+   "title": "Power BI Developer",
+   "location": "Remote - Concord, NC",
    "pay": "?",
    "experience": "?",
    "note": "Couldn't read posting",
    "sources": "SpeedyApply",
-   "url": "https://fa-ewkd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45015"
+   "url": "https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/2059"
   },
   {
    "id": "080de56d",
@@ -536,7 +746,7 @@
   {
    "id": "79caeaf5",
    "first_seen": "2026-12-31",
-   "posted": "2026-12-04",
+   "posted": "2026-12-03",
    "category": "Data analyst",
    "company": "Emerson",
    "title": "Business Data Analyst - Finance",
@@ -546,6 +756,20 @@
    "note": "Couldn't read posting",
    "sources": "SpeedyApply",
    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013894"
+  },
+  {
+   "id": "f9afc123",
+   "first_seen": "2026-12-30",
+   "posted": "2027-01-02",
+   "category": "Other analyst",
+   "company": "ALS",
+   "title": "Metals Analyst",
+   "location": "Middletown, Pennsylvania, United States of America",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/698a54224db8972cecff9370?utm_campaign=Engineering%20and%20Development&utm_source=1103"
   },
   {
    "id": "76dce34f",
@@ -646,20 +870,6 @@
    "url": "https://jbh.bamboohr.com/careers/265/"
   },
   {
-   "id": "17e758e4",
-   "first_seen": "2026-12-30",
-   "posted": "2026-12-30",
-   "category": "Data analyst",
-   "company": "Goldman Sachs",
-   "title": "Platform Solutions - Richardson - Associate - Data Analytics & Reporting - 10256392",
-   "location": "Richardson, TX",
-   "pay": "?",
-   "experience": "?",
-   "note": "Couldn't read posting",
-   "sources": "SpeedyApply",
-   "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/192320"
-  },
-  {
    "id": "549a89be",
    "first_seen": "2026-12-30",
    "posted": "2026-12-30",
@@ -702,6 +912,20 @@
    "url": "https://jobright.ai/jobs/info/6b3454707705faf5cbe8e003?utm_campaign=Data%20Analysis&utm_source=1103"
   },
   {
+   "id": "17e758e4",
+   "first_seen": "2026-12-30",
+   "posted": "2026-12-29",
+   "category": "Data analyst",
+   "company": "Goldman Sachs",
+   "title": "Platform Solutions - Richardson - Associate - Data Analytics & Reporting - 10256392",
+   "location": "Richardson, TX",
+   "pay": "?",
+   "experience": "?",
+   "note": "Couldn't read posting",
+   "sources": "SpeedyApply",
+   "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/192320"
+  },
+  {
    "id": "fafd0b17",
    "first_seen": "2026-12-30",
    "posted": "2026-12-28",
@@ -718,7 +942,7 @@
   {
    "id": "1c7f18e2",
    "first_seen": "2026-12-30",
-   "posted": "2026-12-08",
+   "posted": "2026-12-07",
    "category": "Data analyst",
    "company": "Quest Diagnostics",
    "title": "Data Analyst",
@@ -786,20 +1010,6 @@
    "url": "https://jobright.ai/jobs/info/6b33f5a27705faf5cbe8c1ea?utm_campaign=Data%20Analysis&utm_source=1103"
   },
   {
-   "id": "b4ed6065",
-   "first_seen": "2026-12-29",
-   "posted": "2026-12-29",
-   "category": "Data analyst",
-   "company": "KeyBank",
-   "title": "Quantitative Analytics Associate - Capital",
-   "location": "Remote - Brooklyn, OH +6",
-   "pay": "?",
-   "experience": "?",
-   "note": "Couldn't read posting (HTTP 429)",
-   "sources": "SpeedyApply",
-   "url": "https://keybank.wd5.myworkdayjobs.com/en-US/invite-only_career_site/job/Brooklyn-OH/Quantitative-Analytics-Associate---Capital_R-40080-2"
-  },
-  {
    "id": "653b0857",
    "first_seen": "2026-12-29",
    "posted": "2026-12-29",
@@ -826,6 +1036,20 @@
    "note": "Jobright link: open it to check pay and experience",
    "sources": "Jobright",
    "url": "https://jobright.ai/jobs/info/6b172c85bacfefb9f725d1d4?utm_campaign=Data%20Analysis&utm_source=1103"
+  },
+  {
+   "id": "b4ed6065",
+   "first_seen": "2026-12-29",
+   "posted": "2026-12-28",
+   "category": "Data analyst",
+   "company": "KeyBank",
+   "title": "Quantitative Analytics Associate - Capital",
+   "location": "Remote - Brooklyn, OH +6",
+   "pay": "?",
+   "experience": "?",
+   "note": "Couldn't read posting (HTTP 429)",
+   "sources": "SpeedyApply",
+   "url": "https://keybank.wd5.myworkdayjobs.com/en-US/invite-only_career_site/job/Brooklyn-OH/Quantitative-Analytics-Associate---Capital_R-40080-2"
   },
   {
    "id": "96eba90c",
@@ -870,9 +1094,23 @@
    "url": "https://jobright.ai/jobs/info/6b33ee6acf95b79b8de642df?utm_campaign=Data%20Analysis&utm_source=1103"
   },
   {
+   "id": "8528bcc8",
+   "first_seen": "2026-12-28",
+   "posted": "2027-01-02",
+   "category": "Engineering & ops analyst",
+   "company": "Ameriprise Financial Services, LLC",
+   "title": "Business Systems Analyst I",
+   "location": "Minneapolis, MN, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6b1cd7734818b9566e31b330?utm_campaign=Business%20Analyst&utm_source=1103"
+  },
+  {
    "id": "103ec903",
    "first_seen": "2026-12-28",
-   "posted": "2026-12-29",
+   "posted": "2026-12-28",
    "category": "Other analyst",
    "company": "Xylem",
    "title": "AI and Automation Solutions Analyst - Entry Level",
@@ -882,20 +1120,6 @@
    "note": "",
    "sources": "SimplifyJobs, SpeedyApply",
    "url": "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250"
-  },
-  {
-   "id": "5e50158e",
-   "first_seen": "2026-12-28",
-   "posted": "2026-12-29",
-   "category": "Data analyst",
-   "company": "Judi Health",
-   "title": "Underwriting Data Analyst",
-   "location": "Charlotte, NC +2",
-   "pay": "$95k/yr (~$46/hr)",
-   "experience": "None stated",
-   "note": "",
-   "sources": "Jobright, SpeedyApply",
-   "url": "https://job-boards.greenhouse.io/judihealth/jobs/5509805008"
   },
   {
    "id": "0ca78d53",
@@ -924,6 +1148,20 @@
    "note": "",
    "sources": "SimplifyJobs",
    "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Reimbursement-Analyst-I-TX-78751/1425940000/?ats=successfactors"
+  },
+  {
+   "id": "5e50158e",
+   "first_seen": "2026-12-28",
+   "posted": "2026-12-28",
+   "category": "Data analyst",
+   "company": "Judi Health",
+   "title": "Underwriting Data Analyst",
+   "location": "Charlotte, NC +2",
+   "pay": "$95k/yr (~$46/hr)",
+   "experience": "None stated",
+   "note": "",
+   "sources": "Jobright, SpeedyApply",
+   "url": "https://job-boards.greenhouse.io/judihealth/jobs/5509805008"
   },
   {
    "id": "7f6fe590",
@@ -1012,7 +1250,7 @@
   {
    "id": "556e33d1",
    "first_seen": "2026-12-27",
-   "posted": "2026-12-11",
+   "posted": "2026-12-10",
    "category": "Data analyst",
    "company": "Willow Wealth",
    "title": "Data Analyst",
@@ -1026,7 +1264,7 @@
   {
    "id": "73d922a9",
    "first_seen": "2026-12-27",
-   "posted": "2026-12-11",
+   "posted": "2026-12-10",
    "category": "Data analyst",
    "company": "JPMorgan Chase",
    "title": "Quant analytics associate - Wealth Management",
@@ -1092,20 +1330,6 @@
    "note": "Jobright link: open it to check pay and experience",
    "sources": "Jobright",
    "url": "https://jobright.ai/jobs/info/6b1320ab1d0a5ca530b40f17?utm_campaign=Data%20Analysis&utm_source=1103"
-  },
-  {
-   "id": "c7be124a",
-   "first_seen": "2026-12-26",
-   "posted": "2026-12-26",
-   "category": "Engineering & ops analyst",
-   "company": "Peloton Consulting Group",
-   "title": "Technical Implementation Consultant - Analyst",
-   "location": "Boston, MA, United States",
-   "pay": "?",
-   "experience": "?",
-   "note": "Jobright link: open it to check pay and experience",
-   "sources": "Jobright",
-   "url": "https://jobright.ai/jobs/info/6aa198fa0ffb3d4fea6b5d79?utm_campaign=Consultant&utm_source=1103"
   },
   {
    "id": "36b9d554",
@@ -1332,20 +1556,6 @@
    "url": "https://jobright.ai/jobs/info/6b185f1f9ba6f7c1231d4aa6?utm_campaign=Business%20Analyst&utm_source=1103"
   },
   {
-   "id": "6404585d",
-   "first_seen": "2026-12-23",
-   "posted": "2026-12-23",
-   "category": "Data analyst",
-   "company": "Medicus Economics",
-   "title": "Early-Career Health Data Analyst Using R",
-   "location": "Boston, MA",
-   "pay": "?",
-   "experience": "?",
-   "note": "Couldn't read posting",
-   "sources": "SimplifyJobs, SpeedyApply",
-   "url": "https://medicuseconomics.bamboohr.com/careers/66/"
-  },
-  {
    "id": "b2d519c2",
    "first_seen": "2026-12-23",
    "posted": "2026-12-22",
@@ -1358,6 +1568,20 @@
    "note": "",
    "sources": "SimplifyJobs",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-FL-ORLANDO-05315-WM-ON-CAMPUSRX-FACILITIES/XMLNAME--USA--Analyst-I--Business-Analysis-and-Insights---Health-and-Wellness-Non-Store-Operations--On-site---Call-Center--_R-2745635"
+  },
+  {
+   "id": "6404585d",
+   "first_seen": "2026-12-23",
+   "posted": "2026-12-22",
+   "category": "Data analyst",
+   "company": "Medicus Economics",
+   "title": "Early-Career Health Data Analyst Using R",
+   "location": "Boston, MA",
+   "pay": "?",
+   "experience": "?",
+   "note": "Couldn't read posting",
+   "sources": "SimplifyJobs, SpeedyApply",
+   "url": "https://medicuseconomics.bamboohr.com/careers/66/"
   },
   {
    "id": "b7eb9d71",
@@ -1388,20 +1612,6 @@
    "url": "https://jobright.ai/jobs/info/6b333a5376ff64cd1eb539c3?utm_campaign=Data%20Analysis&utm_source=1103"
   },
   {
-   "id": "670874fc",
-   "first_seen": "2026-12-22",
-   "posted": "2026-12-22",
-   "category": "Data analyst",
-   "company": "Trane Technologies",
-   "title": "2027 Accelerated Development Program - AI & Analytics",
-   "location": "Davidson, NC +1",
-   "pay": "Not listed",
-   "experience": "None stated",
-   "note": "",
-   "sources": "SpeedyApply",
-   "url": "https://tranetechnologies.wd12.myworkdayjobs.com/en-US/trane_technologies_careers/job/Davidson-North-Carolina/XMLNAME-2027-Accelerated-Development-Program---AI---Analytics_JR-7594-1"
-  },
-  {
    "id": "8e6c0d7f",
    "first_seen": "2026-12-22",
    "posted": "2026-12-22",
@@ -1416,9 +1626,23 @@
    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165"
   },
   {
+   "id": "670874fc",
+   "first_seen": "2026-12-22",
+   "posted": "2026-12-21",
+   "category": "Data analyst",
+   "company": "Trane Technologies",
+   "title": "2027 Accelerated Development Program - AI & Analytics",
+   "location": "Davidson, NC +1",
+   "pay": "Not listed",
+   "experience": "None stated",
+   "note": "",
+   "sources": "SpeedyApply",
+   "url": "https://tranetechnologies.wd12.myworkdayjobs.com/en-US/trane_technologies_careers/job/Davidson-North-Carolina/XMLNAME-2027-Accelerated-Development-Program---AI---Analytics_JR-7594-1"
+  },
+  {
    "id": "ae92d39a",
    "first_seen": "2026-12-22",
-   "posted": "2026-12-19",
+   "posted": "2026-12-18",
    "category": "Engineering & ops analyst",
    "company": "Kin",
    "title": "Revenue Operations Analyst - AI Agents",
@@ -1458,34 +1682,6 @@
    "url": "https://jobright.ai/jobs/info/6b1707bdb9f85466568f25e2?utm_campaign=Consultant&utm_source=1103"
   },
   {
-   "id": "22d860a3",
-   "first_seen": "2026-12-21",
-   "posted": "2026-12-22",
-   "category": "Data analyst",
-   "company": "SMX",
-   "title": "Data Analyst - 5918",
-   "location": "USA",
-   "pay": "Not listed",
-   "experience": "None stated",
-   "note": "",
-   "sources": "SpeedyApply",
-   "url": "https://www.smxtech.com/careers/?gh_jid=8238737003"
-  },
-  {
-   "id": "0dde5a1c",
-   "first_seen": "2026-12-21",
-   "posted": "2026-12-22",
-   "category": "Business analyst",
-   "company": "ION Group",
-   "title": "Product Management Quantitative Analyst - 2027 Leadership Development Program",
-   "location": "Uniondale, NY",
-   "pay": "$80k\u201390k/yr (~$38\u201343/hr)",
-   "experience": "None stated",
-   "note": "",
-   "sources": "SimplifyJobs, SpeedyApply",
-   "url": "https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply"
-  },
-  {
    "id": "ac6e2e28",
    "first_seen": "2026-12-21",
    "posted": "2026-12-21",
@@ -1498,6 +1694,20 @@
    "note": "",
    "sources": "SimplifyJobs",
    "url": "https://careers.tranetechnologies.com/global/en/job/JR-7594"
+  },
+  {
+   "id": "22d860a3",
+   "first_seen": "2026-12-21",
+   "posted": "2026-12-21",
+   "category": "Data analyst",
+   "company": "SMX",
+   "title": "Data Analyst - 5918",
+   "location": "USA",
+   "pay": "Not listed",
+   "experience": "None stated",
+   "note": "",
+   "sources": "SpeedyApply",
+   "url": "https://www.smxtech.com/careers/?gh_jid=8238737003"
   },
   {
    "id": "d40d132e",
@@ -1526,6 +1736,34 @@
    "note": "",
    "sources": "SimplifyJobs",
    "url": "https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836/apply"
+  },
+  {
+   "id": "0dde5a1c",
+   "first_seen": "2026-12-21",
+   "posted": "2026-12-21",
+   "category": "Business analyst",
+   "company": "ION Group",
+   "title": "Product Management Quantitative Analyst - 2027 Leadership Development Program",
+   "location": "Uniondale, NY",
+   "pay": "$80k\u201390k/yr (~$38\u201343/hr)",
+   "experience": "None stated",
+   "note": "",
+   "sources": "SimplifyJobs, SpeedyApply",
+   "url": "https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply"
+  },
+  {
+   "id": "1b5fdab3",
+   "first_seen": "2026-12-20",
+   "posted": "2027-01-02",
+   "category": "Data analyst",
+   "company": "Aquestive Therapeutics",
+   "title": "AI Data Analyst",
+   "location": "Warren, NJ, United States",
+   "pay": "?",
+   "experience": "?",
+   "note": "Jobright link: open it to check pay and experience",
+   "sources": "Jobright",
+   "url": "https://jobright.ai/jobs/info/6ad9209e54bbabbab070ce5c?utm_campaign=Engineering%20and%20Development&utm_source=1103"
   },
   {
    "id": "9ceea831",
@@ -1763,12 +2001,12 @@
    "experience": "?",
    "note": "Jobright link: open it to check pay and experience",
    "sources": "Jobright",
-   "url": "https://jobright.ai/jobs/info/6b1198471ea92104b5f82773?utm_campaign=Data%20Analysis&utm_source=1103"
+   "url": "https://jobright.ai/jobs/info/6b04e0e52d88b678f117a5c1?utm_campaign=Data%20Analysis&utm_source=1103"
   },
   {
    "id": "69cc641d",
    "first_seen": "2026-12-20",
-   "posted": "2026-12-21",
+   "posted": "2026-12-20",
    "category": "Data analyst",
    "company": "Gartner",
    "title": "Associate Data Analyst",
@@ -1808,20 +2046,6 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818458"
   },
   {
-   "id": "af178c52",
-   "first_seen": "2026-12-20",
-   "posted": "2026-12-19",
-   "category": "Data analyst",
-   "company": "Fortegra",
-   "title": "Junior Data Analyst",
-   "location": "Jacksonville, FL",
-   "pay": "Not listed",
-   "experience": "None stated",
-   "note": "",
-   "sources": "SimplifyJobs, SpeedyApply",
-   "url": "https://recruiting.ultipro.com/for1024frtf/JobBoard/10967d5b-ac04-43a2-81f2-e75751559c2c/OpportunityDetail?opportunityId=601c6970-e03c-4729-a394-2b475070fa7b"
-  },
-  {
    "id": "f3ac71b9",
    "first_seen": "2026-12-20",
    "posted": "2026-12-18",
@@ -1850,6 +2074,20 @@
    "url": "https://goodapple.applytojob.com/apply/Z8TdorkT0r/Data-Analyst"
   },
   {
+   "id": "af178c52",
+   "first_seen": "2026-12-20",
+   "posted": "2026-12-18",
+   "category": "Data analyst",
+   "company": "Fortegra",
+   "title": "Junior Data Analyst",
+   "location": "Jacksonville, FL",
+   "pay": "Not listed",
+   "experience": "None stated",
+   "note": "",
+   "sources": "SimplifyJobs, SpeedyApply",
+   "url": "https://recruiting.ultipro.com/for1024frtf/JobBoard/10967d5b-ac04-43a2-81f2-e75751559c2c/OpportunityDetail?opportunityId=601c6970-e03c-4729-a394-2b475070fa7b"
+  },
+  {
    "id": "ef11f3b3",
    "first_seen": "2026-12-20",
    "posted": "2026-12-18",
@@ -1876,20 +2114,6 @@
    "note": "Couldn't read posting",
    "sources": "SimplifyJobs",
    "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12360"
-  },
-  {
-   "id": "148b9d56",
-   "first_seen": "2026-12-20",
-   "posted": "2026-12-17",
-   "category": "Data analyst",
-   "company": "Strive",
-   "title": "Data Analyst",
-   "location": "Denver, CO",
-   "pay": "$34\u201340/hr",
-   "experience": "None stated",
-   "note": "",
-   "sources": "SpeedyApply",
-   "url": "https://job-boards.greenhouse.io/strivehealth/jobs/4736662006"
   },
   {
    "id": "70f9c0ed",
@@ -1934,32 +2158,18 @@
    "url": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_15099"
   },
   {
-   "id": "5379ee6d",
+   "id": "148b9d56",
    "first_seen": "2026-12-20",
    "posted": "2026-12-16",
    "category": "Data analyst",
-   "company": "StoneX",
-   "title": "Associate - Applied AI & Data Analytics",
-   "location": "Birmingham, AL",
-   "pay": "?",
-   "experience": "?",
-   "note": "Couldn't read posting (ConnectionError)",
+   "company": "Strive",
+   "title": "Data Analyst",
+   "location": "Denver, CO",
+   "pay": "$34\u201340/hr",
+   "experience": "None stated",
+   "note": "",
    "sources": "SpeedyApply",
-   "url": "https://careers-stonex.icims.com/jobs/18188/associate%2c-applied-ai-%26-data-analytics/job"
-  },
-  {
-   "id": "8485a235",
-   "first_seen": "2026-12-20",
-   "posted": "2026-12-16",
-   "category": "Data analyst",
-   "company": "Norton Healthcare",
-   "title": "Cancer Data Analyst - Certified - Norton Cancer Registry - 6a-2:30p",
-   "location": "Louisville, KY",
-   "pay": "?",
-   "experience": "?",
-   "note": "Couldn't read posting (ConnectionError)",
-   "sources": "SpeedyApply",
-   "url": "https://careers-nortonhealthcare.icims.com/jobs/162811/job"
+   "url": "https://job-boards.greenhouse.io/strivehealth/jobs/4736662006"
   },
   {
    "id": "ee8570c8",
@@ -2002,6 +2212,34 @@
    "note": "",
    "sources": "SimplifyJobs",
    "url": "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886"
+  },
+  {
+   "id": "5379ee6d",
+   "first_seen": "2026-12-20",
+   "posted": "2026-12-15",
+   "category": "Data analyst",
+   "company": "StoneX",
+   "title": "Associate - Applied AI & Data Analytics",
+   "location": "Birmingham, AL",
+   "pay": "?",
+   "experience": "?",
+   "note": "Couldn't read posting (ConnectionError)",
+   "sources": "SpeedyApply",
+   "url": "https://careers-stonex.icims.com/jobs/18188/associate%2c-applied-ai-%26-data-analytics/job"
+  },
+  {
+   "id": "8485a235",
+   "first_seen": "2026-12-20",
+   "posted": "2026-12-15",
+   "category": "Data analyst",
+   "company": "Norton Healthcare",
+   "title": "Cancer Data Analyst - Certified - Norton Cancer Registry - 6a-2:30p",
+   "location": "Louisville, KY",
+   "pay": "?",
+   "experience": "?",
+   "note": "Couldn't read posting (ConnectionError)",
+   "sources": "SpeedyApply",
+   "url": "https://careers-nortonhealthcare.icims.com/jobs/162811/job"
   },
   {
    "id": "7fb6788e",
@@ -2160,7 +2398,7 @@
   {
    "id": "f68d0892",
    "first_seen": "2026-12-20",
-   "posted": "2026-12-05",
+   "posted": "2026-12-04",
    "category": "Data analyst",
    "company": "Goldman Sachs",
    "title": "Internal Audit - New York - Associate - Data Analytics & Reporting - 10122198",
@@ -2195,12 +2433,12 @@
    "location": "Leawood, KS",
    "pay": "Not listed",
    "experience": "0 yrs OK",
-   "note": "(from 2026-12-21 read)",
+   "note": "",
    "sources": "SimplifyJobs",
    "url": "https://kbpbrands.wd1.myworkdayjobs.com/Careers/job/Leawood-KS/Associate-Business-System-Analyst_R26_00987"
   }
  ],
- "dropped_md": "| Company | Role | Why |\n|---|---|---|\n| Accenture | [Sales Data Analyst](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/GA---Atlanta/Sales-Data-Analyst_R00381833) | Requires 1+ yrs experience: \u201cMinimum of 1 year of experience in sales reporting, sales analytics, or data analytics\u201d (from 2026-12-21 read) |\n| Amazon | [ICQA Data Analyst](https://www.amazon.jobs/jobs/10635263/apply) | Requires 1+ yrs experience: \u201c1+ years of Microsoft Office products and applications experience\u201d |\n| BBVA | [Algo Trading Quant- Credit Trading Analyst](https://bbva.wd3.myworkdayjobs.com/en-US/bbva/job/New-York/Algo-Trading-Quant--Credit-Trading-Analyst_JR00121590) | Requires 1+ yrs experience: \u201cExperience : 1-3 years in a quantitative research, algorithmic trading, or data science role within \u201d |\n| City of New York | [Exemptions Data Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682976-exemptions-data-analyst?oga=true) | Requires 1+ yrs experience: \u201cA doctorate degree from an accredited college or university with specialization in an appropriate fi\u201d |\n| City of New York | [Data Analyst - Data Analytics and Reporting](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550521-data-analyst-data-analytics-and-reporting?oga=true) | Requires 2+ yrs experience: \u201cAnalyst ($77,327): Bachelor's degree and a minimum of two years of experience in data analytics and \u201d |\n| Delta Dental | [Provider Operations Data Analyst](https://rhsc.wd5.myworkdayjobs.com/en-US/delta_dental_of_michigan/job/Okemos-MI/Provider-Operations-Data-Analyst_JR101552-1) | Requires 1+ yrs experience: \u201cPosition requires a bachelor\u2019s degree in data analytics, business administration, health administrat\u201d |\n| Dolls Kill | [Merchandise & Marketing Data Analyst](https://jobs.lever.co/dollskill/ab1e6ec0-7665-4261-98f3-e1d261dc4cd9) | Requires 1+ yrs experience: \u201c1\u20133 years of experience as a data analyst or business analyst in a fast-paced retail, eCommerce or D\u201d |\n| Gainwell Technologies | [Early Career Business Analyst](https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors) | Requires 2+ yrs experience: \u201c2+ years of experience building and maintaining Microsoft Access databases.\u201d |\n| GlobalFoundries | [Data Systems and Automation Analyst](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604457) | Requires 1+ yrs experience: \u201cOne to two years of relevant experience, including internships, co-ops, academic projects, or compar\u201d |\n| Guidehouse | [Data Analytics and Visualization Consultant](https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---VA-Arlington/Data-Analytics-and-Visualization-Consultant_47061) | Requires 1+ yrs experience: \u201cONE (1)+ year of overall work experience\u201d |\n| Inadev | [Reporting/Data Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732828) | Requires 1+ yrs experience: \u201cMust possess at least 1 year of experience in management consulting, advisory, or professional servi\u201d |\n| MIT Lincoln Laboratory | [Data Analyst](https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/?ats=successfactors) | Requires 1+ yrs experience: \u201cTypically, 1+ years of relevant research, engineering, or other technical experience; a Master\u2019s deg\u201d |\n| NASCAR | [Data Analyst](https://nascar.wd1.myworkdayjobs.com/en-US/nascar/job/Daytona-Beach-FL/Data-Analyst_JR14514) | Requires 1+ yrs experience: \u201c1-3 years of experience in data analysis, technical analytics, or a similar role.\u201d (from 2026-12-26 read) |\n| Nelnet | [Data Analyst I - Consumer Loan Analytics](https://nelnet.wd1.myworkdayjobs.com/en-US/mynelnet/job/Lincoln-NE/Data-Analyst-I---Consumer-Loan-Analytics_R23491) | Requires 1+ yrs experience: \u201cPrior exposure to data analytics through coursework, projects, internships, or ~1 year of profession\u201d |\n| North Mississippi Health Services | [Data Analyst](https://nmhs.wd108.myworkdayjobs.com/NMHS/job/NMMC---Tupelo/ANALYST--DATA_JR101430-1) | Pays $16\u201320/hr, under $30/hr |\n| Oak Ridge National Laboratory | [Metadata Analyst - Associate](https://jobs.ornl.gov/job/Oak-Ridge-Metadata-Analyst,-Associate-TN-37830/1452250800/?ats=successfactors) | Requires 2+ yrs experience: \u201cBS degree in atmospheric science, information science, or a related field with minimum two years of \u201d |\n| Omnicom Group | [Digital Analytics Associate](https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Associate--Analytics_R20776) | Pays $24\u201326/hr, under $30/hr (from 2026-12-22 read) |\n| Penn State | [Business Analyst - AI Portfolio Shared Services](https://psu.wd1.myworkdayjobs.com/en-US/psu_staff/job/Penn-State-University-Park/Business-Analyst---AI-Portfolio-Shared-Services_REQ_0000084728-2) | Requires 1+ yrs experience: \u201c1+ years of relevant experience; or an equivalent combination of education and experience accepted\u201d |\n| PNC | [Quantitative Analytics & Model Development Analyst - Retail Lending](https://pnc.wd5.myworkdayjobs.com/en-US/external/job/PA---Pittsburgh-15222/Quantitative-Analytics---Model-Development-Analyst---Retail-Lending_R241184-1) | Requires 1+ yrs experience: \u201c1\u20132 years of experience in quantitative modeling, reinforcement learning, optimization modeling, or \u201d |\n| Raymond James | [Data Analyst - Analytics & Insights](https://raymondjames.wd1.myworkdayjobs.com/en-US/raymondjamescareers/job/Saint-Petersburg-Florida---United-States/Data-Analyst---Analytics---Insights_R-0014285) | Requires 3+ yrs experience: \u201cMinimum of one (1) to three (3) years of relevant experience in working with data analytics, reporti\u201d (from 2026-12-26 read) |\n| SCP Health | [Business Data Analyst I](https://schumacher.wd1.myworkdayjobs.com/en-US/corporate-careers/job/SCP---Dallas-Office/Business-Data-Analyst-I_JR6919-1) | Requires 1+ yrs experience: \u201c1\u20133 years of relevant experience in data analysis, reporting, or a related field\u201d |\n",
- "health_md": "| Source | URL | Postings read | Matched | Status |\n|---|---|---|---|---|\n| SimplifyJobs | SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json | 3405 | 75 | OK |\n| SpeedyApply | speedyapply/2027-AI-College-Jobs/main/NEW_GRAD_USA.md | 565 | 45 | OK |\n| SpeedyApply | speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md | 937 | 3 | OK |\n| Jobright | jobright-ai/2026-Data-Analysis-New-Grad/master/README.md | 310 | 45 | OK |\n| Jobright | jobright-ai/2026-Business-Analyst-New-Grad/master/README.md | 31 | 18 | OK |\n| Jobright | jobright-ai/2026-Consultant-New-Grad/master/README.md | 242 | 8 | OK |\n| Jobright | jobright-ai/2026-Engineering-New-Grad/master/README.md | 676 | 8 | OK |",
+ "dropped_md": "| Company | Role | Why |\n|---|---|---|\n| Amazon | [ICQA Data Analyst](https://www.amazon.jobs/jobs/10635263/apply) | Requires 1+ yrs experience: \u201c1+ years of Microsoft Office products and applications experience\u201d |\n| BBVA | [Algo Trading Quant- Credit Trading Analyst](https://bbva.wd3.myworkdayjobs.com/en-US/bbva/job/New-York/Algo-Trading-Quant--Credit-Trading-Analyst_JR00121590) | Requires 1+ yrs experience: \u201cExperience : 1-3 years in a quantitative research, algorithmic trading, or data science role within \u201d |\n| City of New York | [Exemptions Data Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682976-exemptions-data-analyst?oga=true) | Requires 1+ yrs experience: \u201cA doctorate degree from an accredited college or university with specialization in an appropriate fi\u201d |\n| City of New York | [Data Analyst - Data Analytics and Reporting](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550521-data-analyst-data-analytics-and-reporting?oga=true) | Requires 2+ yrs experience: \u201cAnalyst ($77,327): Bachelor's degree and a minimum of two years of experience in data analytics and \u201d |\n| Delta Dental | [Provider Operations Data Analyst](https://rhsc.wd5.myworkdayjobs.com/en-US/delta_dental_of_michigan/job/Okemos-MI/Provider-Operations-Data-Analyst_JR101552-1) | Requires 1+ yrs experience: \u201cPosition requires a bachelor\u2019s degree in data analytics, business administration, health administrat\u201d |\n| Dolls Kill | [Merchandise & Marketing Data Analyst](https://jobs.lever.co/dollskill/ab1e6ec0-7665-4261-98f3-e1d261dc4cd9) | Requires 1+ yrs experience: \u201c1\u20133 years of experience as a data analyst or business analyst in a fast-paced retail, eCommerce or D\u201d |\n| Gainwell Technologies | [Early Career Business Analyst](https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors) | Requires 2+ yrs experience: \u201c2+ years of experience building and maintaining Microsoft Access databases.\u201d |\n| GlobalFoundries | [Data Systems and Automation Analyst](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604457) | Requires 1+ yrs experience: \u201cOne to two years of relevant experience, including internships, co-ops, academic projects, or compar\u201d |\n| Guidehouse | [Data Analytics and Visualization Consultant](https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---VA-Arlington/Data-Analytics-and-Visualization-Consultant_47061) | Requires 1+ yrs experience: \u201cONE (1)+ year of overall work experience\u201d |\n| Inadev | [Reporting/Data Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732828) | Requires 1+ yrs experience: \u201cMust possess at least 1 year of experience in management consulting, advisory, or professional servi\u201d |\n| MIT Lincoln Laboratory | [Data Analyst](https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/?ats=successfactors) | Requires 1+ yrs experience: \u201cTypically, 1+ years of relevant research, engineering, or other technical experience; a Master\u2019s deg\u201d |\n| NASCAR | [Data Analyst](https://nascar.wd1.myworkdayjobs.com/en-US/nascar/job/Daytona-Beach-FL/Data-Analyst_JR14514) | Requires 1+ yrs experience: \u201c1-3 years of experience in data analysis, technical analytics, or a similar role.\u201d (from 2026-12-26 read) |\n| Nelnet | [Data Analyst I - Consumer Loan Analytics](https://nelnet.wd1.myworkdayjobs.com/en-US/mynelnet/job/Lincoln-NE/Data-Analyst-I---Consumer-Loan-Analytics_R23491) | Requires 1+ yrs experience: \u201cPrior exposure to data analytics through coursework, projects, internships, or ~1 year of profession\u201d |\n| North Mississippi Health Services | [Data Analyst](https://nmhs.wd108.myworkdayjobs.com/NMHS/job/NMMC---Tupelo/ANALYST--DATA_JR101430-1) | Pays $16\u201320/hr, under $30/hr |\n| Omnicom Group | [Digital Analytics Associate](https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Associate--Analytics_R20776) | Pays $24\u201326/hr, under $30/hr (from 2026-12-22 read) |\n| Penn State | [Business Analyst - AI Portfolio Shared Services](https://psu.wd1.myworkdayjobs.com/en-US/psu_staff/job/Penn-State-University-Park/Business-Analyst---AI-Portfolio-Shared-Services_REQ_0000084728-2) | Requires 1+ yrs experience: \u201c1+ years of relevant experience; or an equivalent combination of education and experience accepted\u201d |\n| PNC | [Quantitative Analytics & Model Development Analyst - Retail Lending](https://pnc.wd5.myworkdayjobs.com/en-US/external/job/PA---Pittsburgh-15222/Quantitative-Analytics---Model-Development-Analyst---Retail-Lending_R241184-1) | Requires 1+ yrs experience: \u201c1\u20132 years of experience in quantitative modeling, reinforcement learning, optimization modeling, or \u201d |\n| Raymond James | [Data Analyst - Analytics & Insights](https://raymondjames.wd1.myworkdayjobs.com/en-US/raymondjamescareers/job/Saint-Petersburg-Florida---United-States/Data-Analyst---Analytics---Insights_R-0014285) | Requires 3+ yrs experience: \u201cMinimum of one (1) to three (3) years of relevant experience in working with data analytics, reporti\u201d (from 2026-12-26 read) |\n| SCP Health | [Business Data Analyst I](https://schumacher.wd1.myworkdayjobs.com/en-US/corporate-careers/job/SCP---Dallas-Office/Business-Data-Analyst-I_JR6919-1) | Requires 1+ yrs experience: \u201c1\u20133 years of relevant experience in data analysis, reporting, or a related field\u201d |\n",
+ "health_md": "| Source | URL | Postings read | Matched | Status |\n|---|---|---|---|---|\n| SimplifyJobs | SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json | 3403 | 74 | OK |\n| SpeedyApply | speedyapply/2027-AI-College-Jobs/main/NEW_GRAD_USA.md | 568 | 44 | OK |\n| SpeedyApply | speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md | 939 | 4 | OK |\n| Jobright | jobright-ai/2026-Data-Analysis-New-Grad/master/README.md | 318 | 47 | OK |\n| Jobright | jobright-ai/2026-Business-Analyst-New-Grad/master/README.md | 34 | 21 | OK |\n| Jobright | jobright-ai/2026-Consultant-New-Grad/master/README.md | 243 | 7 | OK |\n| Jobright | jobright-ai/2026-Engineering-New-Grad/master/README.md | 1086 | 21 | OK |",
  "waiting": 0
 }
